@@ -3,11 +3,11 @@ const taskInput = document.getElementById('taskInput');
 const taskList = document.getElementById('taskList');
 
 const cardThemes = [
-  { bg: '#cfe2ff', border: '#b6d4fe' }, // голубой (по умолчанию)
-  { bg: '#d1e7dd', border: '#badbcc' }, // зелёный
-  { bg: '#fff3cd', border: '#ffecb5' }, // жёлтый
-  { bg: '#f8d7da', border: '#f5c2c7' }, // розовый
-  { bg: '#e2e3e5', border: '#d3d6d8' }, // серый
+  { bg: '#cfe2ff', border: '#b6d4fe' },
+  { bg: '#d1e7dd', border: '#badbcc' },
+  { bg: '#fff3cd', border: '#ffecb5' },
+  { bg: '#f8d7da', border: '#f5c2c7' },
+  { bg: '#e2e3e5', border: '#d3d6d8' },
 ];
 
 const createTaskElement = (text) => {
@@ -61,13 +61,11 @@ taskList.addEventListener('click', (e) => {
   const taskItem = btn.closest('.task-item');
   if (!taskItem) return;
 
-  // 1. Удаление задачи
   if (btn.classList.contains('btn-delete')) {
     taskItem.remove();
     return;
   }
 
-  // 2. Изменение цвета карточки
   if (btn.classList.contains('btn-color')) {
     const currentIndex = Number(taskItem.dataset.colorIndex || 0);
     const nextIndex = (currentIndex + 1) % cardThemes.length;
@@ -77,7 +75,6 @@ taskList.addEventListener('click', (e) => {
     return;
   }
 
-  // 3. Изменение текста задачи
   if (btn.classList.contains('btn-edit')) {
     const isEditing = taskItem.classList.contains('editing');
 
