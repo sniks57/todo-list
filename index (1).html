@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ваш дневник</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ваш дневник</h1>
+
+    <form id="taskForm" class="task-form">
+      <input type="text" id="taskInput" placeholder="Введите текст задачи..." required>
+      <button type="submit" class="btn btn-create">Создать задачу</button>
+    </form>
+
+    <ul id="taskList" class="task-list">
+      <li class="task-item">
+        <span class="task-text">Задача 3</span>
+        <div class="task-actions">
+          <button type="button" class="btn btn-color">Изменить цвет</button>
+          <button type="button" class="btn btn-edit">Изменить текст</button>
+          <button type="button" class="btn btn-delete">удалить</button>
+        </div>
+      </li>
+      <li class="task-item">
+        <span class="task-text">Задача 2</span>
+        <div class="task-actions">
+          <button type="button" class="btn btn-color">Изменить цвет</button>
+          <button type="button" class="btn btn-edit">Изменить текст</button>
+          <button type="button" class="btn btn-delete">удалить</button>
+        </div>
+      </li>
+      <li class="task-item">
+        <span class="task-text">Задача 1</span>
+        <div class="task-actions">
+          <button type="button" class="btn btn-color">Изменить цвет</button>
+          <button type="button" class="btn btn-edit">Изменить текст</button>
+          <button type="button" class="btn btn-delete">удалить</button>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
